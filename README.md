@@ -2,6 +2,8 @@
 
 Một công cụ hỗ trợ bởi AI để phân tích bản chép lời video YouTube, tự động tạo các chương cho video và đề xuất từ khóa SEO để cải thiện khả năng hiển thị của video.
 
+**[➡️ Dùng thử trực tuyến ⬅️](https://[INSERT_YOUR_LIVE_DEMO_URL_HERE])**
+
 ## ✨ Tính năng
 
 -   **Tạo chương tự động**: Dán bản chép lời video và AI sẽ tự động tạo ra các chương có dấu thời gian (timestamp).
@@ -27,6 +29,8 @@ Một công cụ hỗ trợ bởi AI để phân tích bản chép lời video Y
 # 🇬🇧 YouTube AI Assistant
 
 An AI-powered tool to analyze YouTube video transcripts, automatically generate video chapters, and suggest SEO keywords to improve video visibility.
+
+**[➡️ Try it Live! ⬅️](https://[INSERT_YOUR_LIVE_DEMO_URL_HERE])**
 
 ## ✨ Features
 
