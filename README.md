@@ -30,7 +30,7 @@ Một công cụ hỗ trợ bởi AI để phân tích bản chép lời video Y
 
 An AI-powered tool to analyze YouTube video transcripts, automatically generate video chapters, and suggest SEO keywords to improve video visibility.
 
-**[➡️ Try it Live! ⬅️](https://[INSERT_YOUR_LIVE_DEMO_URL_HERE])**
+**[➡️ Try it Live! ⬅️](https://https://ai.studio/apps/drive/15-gWYLxbd6v2E3mDD6ptn5vdebexdj8C)**
 
 ## ✨ Features
 
