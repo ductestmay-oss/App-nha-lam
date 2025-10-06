@@ -2,7 +2,7 @@
 
 Một công cụ hỗ trợ bởi AI để phân tích bản chép lời video YouTube, tự động tạo các chương cho video và đề xuất từ khóa SEO để cải thiện khả năng hiển thị của video.
 
-**[➡️ Dùng thử trực tuyến ⬅️](https://[INSERT_YOUR_LIVE_DEMO_URL_HERE])**
+**[➡️ Dùng thử trực tuyến ⬅️](https://https://ai.studio/apps/drive/15-gWYLxbd6v2E3mDD6ptn5vdebexdj8C)**
 
 ## ✨ Tính năng
 
